@@ -1,6 +1,9 @@
 fastapi
+fastapi[standard]
 uvicorn
 sqlalchemy
 passlib
 bcrypt
 argon2-cffi
+python-jose
+python-multipart
